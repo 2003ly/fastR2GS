@@ -1,13 +1,40 @@
-__pycache__
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build
 build/
-*.egg-info
+dist/
+CMakeFiles/
+CMakeCache.txt
+
+# CUDA/C++
+*.o
+*.obj
+*.so
+*.dll
+*.lib
+*.a
+*.exp
+*.pdb
+*.pyd
+
+# VSCode
 .vscode/
+
+# PyTorch Extension
+torch_extensions/
+
+# Logs
+*.log
+
+# Dataset
 data/
-output
-*.zip
-TIGRE*
-volume_processed/
-volume_raw
-FIPS_raw
-FIPS_processed
-other_scripts
+
+# Checkpoints
+output/
+checkpoints/
+
+# TensorBoard
+runs/
